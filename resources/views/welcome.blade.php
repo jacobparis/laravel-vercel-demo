@@ -46,7 +46,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5V6.75A2.25 2.25 0 0 1 5.25 4.5h13.5A2.25 2.25 0 0 1 21 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 17.25v-.75Zm0 0 5.59-5.59a2.25 2.25 0 0 1 3.182 0L15 14.137l1.59-1.59a2.25 2.25 0 0 1 3.182 0L21 13.773M14.25 8.25h.008v.008h-.008V8.25Z"/>
                             </svg>
                             <span class="font-medium text-zinc-200">Choose an image</span>
-                            <span id="file-name" class="mt-2 text-sm text-zinc-500">PNG, JPEG, GIF, or WebP up to 6 MB</span>
+                            <span id="file-name" class="mt-2 text-sm text-zinc-500">PNG, JPEG, GIF, or WebP up to 4 MB</span>
                             <input id="asset-input" class="sr-only" type="file" name="asset" accept="image/*" required>
                         </label>
 
@@ -125,7 +125,7 @@
             const socketState = document.querySelector('#socket-state');
 
             input.addEventListener('change', () => {
-                fileName.textContent = input.files?.[0]?.name ?? 'PNG, JPEG, GIF, or WebP up to 6 MB';
+                fileName.textContent = input.files?.[0]?.name ?? 'PNG, JPEG, GIF, or WebP up to 4 MB';
             });
 
             const showPending = () => {

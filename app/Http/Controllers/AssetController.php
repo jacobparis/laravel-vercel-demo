@@ -67,7 +67,7 @@ class AssetController extends Controller
     public function store(Request $request): RedirectResponse
     {
         $validated = $request->validate([
-            'asset' => ['required', 'image', 'max:6144'],
+            'asset' => ['required', 'image', 'max:4096'],
         ]);
         $file = $validated['asset'];
         $assetId = (string) Str::ulid();
