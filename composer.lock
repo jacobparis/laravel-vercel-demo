@@ -5846,12 +5846,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/jacobparis/vercel-laravel.git",
-                "reference": "5947c466645ebccf6291d04d541c5d621aaa83d6"
+                "reference": "0384b0bc9dff214ac0b3dc198b77395a91cf35b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jacobparis/vercel-laravel/zipball/5947c466645ebccf6291d04d541c5d621aaa83d6",
-                "reference": "5947c466645ebccf6291d04d541c5d621aaa83d6",
+                "url": "https://api.github.com/repos/jacobparis/vercel-laravel/zipball/0384b0bc9dff214ac0b3dc198b77395a91cf35b8",
+                "reference": "0384b0bc9dff214ac0b3dc198b77395a91cf35b8",
                 "shasum": ""
             },
             "require": {
@@ -5888,7 +5888,7 @@
                 "issues": "https://github.com/jacobparis/vercel-laravel/issues",
                 "source": "https://github.com/jacobparis/vercel-laravel"
             },
-            "time": "2026-07-28T19:16:35+00:00"
+            "time": "2026-07-28T19:33:21+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
